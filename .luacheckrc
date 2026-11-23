@@ -49626,6 +49626,10 @@ stds.corerpg = {
 					read_only = false,
 					other_fields = false,
 				},
+				onInitResultUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
 			},
 		},
 		ActorHealthManager = {
@@ -54970,6 +54974,10 @@ stds.corerpg = {
 					other_fields = false,
 				},
 				hasTextOrTag = {
+					read_only = false,
+					other_fields = false,
+				},
+				helperAddNegatedFilter = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -62374,6 +62382,10 @@ stds.corerpg = {
 					read_only = false,
 					other_fields = false,
 				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
 				onTabletopInit = {
 					read_only = false,
 					other_fields = false,
@@ -63301,7 +63313,19 @@ stds.corerpg = {
 					read_only = false,
 					other_fields = false,
 				},
-				calcTokenVisionGridDistance = {
+				applyActorVisionMods = {
+					read_only = false,
+					other_fields = false,
+				},
+				applyGridLightingDistance = {
+					read_only = false,
+					other_fields = false,
+				},
+				applyGridVisionDistance = {
+					read_only = false,
+					other_fields = false,
+				},
+				canPerceive = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -63317,15 +63341,43 @@ stds.corerpg = {
 					read_only = false,
 					other_fields = false,
 				},
-				findLightPresetByTag = {
+				findLightPresetDataByTag = {
 					read_only = false,
 					other_fields = false,
 				},
-				getEffectLightData = {
+				getActorLightEffectData = {
 					read_only = false,
 					other_fields = false,
 				},
-				getEffectPresetLightData = {
+				getActorLightPresetData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorLights = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorLightsEffectData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorVisions = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorVisionsApplyMods = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorVisionsDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorVisionsEffectData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorVisionsSensesData = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -63345,19 +63397,15 @@ stds.corerpg = {
 					read_only = false,
 					other_fields = false,
 				},
-				getTokenVisionEffectData = {
+				getTokenLightingPrevData = {
 					read_only = false,
 					other_fields = false,
 				},
-				getTokenVisionInfo = {
+				getTokenVisionData = {
 					read_only = false,
 					other_fields = false,
 				},
 				getTokenVisionPrevData = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTokenVisionSensesData = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -63366,6 +63414,18 @@ stds.corerpg = {
 					other_fields = false,
 				},
 				getVisionFields = {
+					read_only = false,
+					other_fields = false,
+				},
+				isBlinded = {
+					read_only = false,
+					other_fields = false,
+				},
+				isBlindedVisionKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInvisible = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -97342,6 +97402,10 @@ stds.corerpg = {
 			read_only = false,
 			fields = {
 				BUTTON_PADDING = {
+					read_only = false,
+					other_fields = false,
+				},
+				RIGHT_PADDING = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -737786,7 +737850,15 @@ stds.dnd5e = {
 					read_only = false,
 					other_fields = false,
 				},
+				buildPerformPowerUsageData = {
+					read_only = false,
+					other_fields = false,
+				},
 				clearSpellUpcast = {
+					read_only = false,
+					other_fields = false,
+				},
+				consumePowerUse = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -737826,6 +737898,10 @@ stds.dnd5e = {
 					read_only = false,
 					other_fields = false,
 				},
+				getPowerUsageData = {
+					read_only = false,
+					other_fields = false,
+				},
 				getSpellCantripBoost = {
 					read_only = false,
 					other_fields = false,
@@ -737850,6 +737926,14 @@ stds.dnd5e = {
 					read_only = false,
 					other_fields = false,
 				},
+				handlePowerUsesCheck = {
+					read_only = false,
+					other_fields = false,
+				},
+				handlePowerUsesUsage = {
+					read_only = false,
+					other_fields = false,
+				},
 				handleSpellSlotManualSelection = {
 					read_only = false,
 					other_fields = false,
@@ -737867,6 +737951,14 @@ stds.dnd5e = {
 					other_fields = false,
 				},
 				hasPowerConc = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasPowerUsesAvailable = {
+					read_only = false,
+					other_fields = false,
+				},
+				notifyPowerUseNoUses = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1084910,6 +1085002,10 @@ stds.pfrpg2 = {
 					read_only = false,
 					other_fields = false,
 				},
+				RACIAL_TRAIT_SIZE_TINY = {
+					read_only = false,
+					other_fields = false,
+				},
 				RACIAL_TRAIT_SLOW_AND_STEADY = {
 					read_only = false,
 					other_fields = false,
@@ -1239505,427 +1239601,6 @@ stds.pfrpg2 = {
 				},
 			},
 		},
-		initdecrease = {
-			read_only = false,
-			fields = {
-				addItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				addItemData = {
-					read_only = false,
-					other_fields = false,
-				},
-				addItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				bringToFront = {
-					read_only = false,
-					other_fields = false,
-				},
-				clear = {
-					read_only = false,
-					other_fields = false,
-				},
-				clearItemsData = {
-					read_only = false,
-					other_fields = false,
-				},
-				cycleLabel = {
-					read_only = false,
-					other_fields = false,
-				},
-				cycleValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getDatabaseNode = {
-					read_only = false,
-					other_fields = false,
-				},
-				getDefaultIndex = {
-					read_only = false,
-					other_fields = false,
-				},
-				getIndex = {
-					read_only = false,
-					other_fields = false,
-				},
-				getItemDataByValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				getItemsData = {
-					read_only = false,
-					other_fields = false,
-				},
-				getMetadata = {
-					read_only = false,
-					other_fields = false,
-				},
-				getName = {
-					read_only = false,
-					other_fields = false,
-				},
-				getOptionData = {
-					read_only = false,
-					other_fields = false,
-				},
-				getOptionItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				getPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getScrollState = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSize = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSourcePath = {
-					read_only = false,
-					other_fields = false,
-				},
-				getStringValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValueCount = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValues = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValuesData = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasIcon = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasValues = {
-					read_only = false,
-					other_fields = false,
-				},
-				initialize = {
-					read_only = false,
-					other_fields = false,
-				},
-				initialize2 = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				isReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				isVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				loadSourceData = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickRelease = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDoubleClick = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrag = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragEnd = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrop = {
-					read_only = false,
-					other_fields = false,
-				},
-				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHover = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHoverUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onMenuSelection = {
-					read_only = false,
-					other_fields = false,
-				},
-				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onSourceUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onVisibilityChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onWheel = {
-					read_only = false,
-					other_fields = false,
-				},
-				onZoom = {
-					read_only = false,
-					other_fields = false,
-				},
-				performDefaultIndexInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				performDisplayParamInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				performOptionDataInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				performSourceCleanup = {
-					read_only = false,
-					other_fields = false,
-				},
-				performSourceInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				performUICleanup = {
-					read_only = false,
-					other_fields = false,
-				},
-				performUIInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				refreshDisplay = {
-					read_only = false,
-					other_fields = false,
-				},
-				refreshSourceData = {
-					read_only = false,
-					other_fields = false,
-				},
-				refreshSourceDisplay = {
-					read_only = false,
-					other_fields = false,
-				},
-				registerMenuItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				removeItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				removeItemData = {
-					read_only = false,
-					other_fields = false,
-				},
-				replaceItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetMenuItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				resolveOptionItemData = {
-					read_only = false,
-					other_fields = false,
-				},
-				saveSourceData = {
-					read_only = false,
-					other_fields = false,
-				},
-				sendToBack = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredHeight = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredWidth = {
-					read_only = false,
-					other_fields = false,
-				},
-				setBackColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setDefaultIndex = {
-					read_only = false,
-					other_fields = false,
-				},
-				setDisplayColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setDisplayFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setHoverCursor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setIcon = {
-					read_only = false,
-					other_fields = false,
-				},
-				setIndex = {
-					read_only = false,
-					other_fields = false,
-				},
-				setItemData = {
-					read_only = false,
-					other_fields = false,
-				},
-				setItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				setMetadata = {
-					read_only = false,
-					other_fields = false,
-				},
-				setReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSourceField = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSourcePath = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStateFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStaticBounds = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStringValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTooltipText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				updateDisplay = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
 		initdecrease_label = {
 			read_only = false,
 			fields = {
@@ -1242848,6 +1242523,427 @@ stds.pfrpg2 = {
 					other_fields = false,
 				},
 				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		initsource = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
 					read_only = false,
 					other_fields = false,
 				},
