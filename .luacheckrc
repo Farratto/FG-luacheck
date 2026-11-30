@@ -63341,6 +63341,10 @@ stds.corerpg = {
 					read_only = false,
 					other_fields = false,
 				},
+				clearVisionTypes = {
+					read_only = false,
+					other_fields = false,
+				},
 				findLightPresetDataByTag = {
 					read_only = false,
 					other_fields = false,
@@ -63422,6 +63426,10 @@ stds.corerpg = {
 					other_fields = false,
 				},
 				isBlindedVisionKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				isConcealedFrom = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -179639,6 +179647,14 @@ stds.dnd2e = {
 					other_fields = false,
 				},
 				getAuraValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getBaseMaxMod = {
+					read_only = false,
+					other_fields = false,
+				},
+				getBaseMinMod = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -730832,6 +730848,10 @@ stds.dnd5e = {
 					read_only = false,
 					other_fields = false,
 				},
+				calcActionRecoveryClass = {
+					read_only = false,
+					other_fields = false,
+				},
 				getAbilityBonus = {
 					read_only = false,
 					other_fields = false,
@@ -731081,6 +731101,26 @@ stds.dnd5e = {
 					other_fields = false,
 				},
 				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performActionCheck = {
+					read_only = false,
+					other_fields = false,
+				},
+				performActionDeathSave = {
+					read_only = false,
+					other_fields = false,
+				},
+				performActionInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performActionRecovery = {
+					read_only = false,
+					other_fields = false,
+				},
+				performActionSave = {
 					read_only = false,
 					other_fields = false,
 				},
