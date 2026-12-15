@@ -179711,6 +179711,18 @@ stds.dnd2e = {
 					read_only = false,
 					other_fields = false,
 				},
+				decodeEffectFromCT = {
+					read_only = false,
+					other_fields = false,
+				},
+				encodeEffectForCT = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActionEffectText = {
+					read_only = false,
+					other_fields = false,
+				},
 				getAuraColor = {
 					read_only = false,
 					other_fields = false,
@@ -179743,11 +179755,19 @@ stds.dnd2e = {
 					read_only = false,
 					other_fields = false,
 				},
+				getDurationUnitRounds = {
+					read_only = false,
+					other_fields = false,
+				},
 				getEffectAurasFromAllTokens = {
 					read_only = false,
 					other_fields = false,
 				},
 				getEffectNodesByName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEffectVarUnitsTag = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -179776,6 +179796,10 @@ stds.dnd2e = {
 					other_fields = false,
 				},
 				onEffectPreAdd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEffectVarUnitsTextDecode = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -179812,6 +179836,10 @@ stds.dnd2e = {
 					other_fields = false,
 				},
 				setupAuraEffectsSupport = {
+					read_only = false,
+					other_fields = false,
+				},
+				setupDurationUnits = {
 					read_only = false,
 					other_fields = false,
 				},
